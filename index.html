@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SalonSphere Pro enterprise salon and spa marketplace platform." />
+    <title>SalonSphere Pro</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #080a0f; color: #f7f2e8; }
+      body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top left, rgba(212,175,55,.24), transparent 34rem), #080a0f; }
+      main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 56px 0; }
+      nav { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 18px 0; }
+      a { color: inherit; text-decoration: none; }
+      .brand { font-weight: 800; letter-spacing: .02em; }
+      .links { display: flex; gap: 10px; flex-wrap: wrap; }
+      .pill, button { border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.08); color: #fff; padding: 10px 14px; border-radius: 999px; }
+      .hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 32px; align-items: center; min-height: 72vh; }
+      h1 { font-size: clamp(42px, 7vw, 88px); line-height: .92; margin: 0 0 22px; max-width: 820px; }
+      p { color: #cfc8b8; font-size: 18px; line-height: 1.65; }
+      .panel { border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.08); backdrop-filter: blur(18px); border-radius: 22px; padding: 22px; box-shadow: 0 24px 80px rgba(0,0,0,.32); }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+      .card { border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.06); border-radius: 8px; padding: 16px; }
+      .metric { font-size: 30px; font-weight: 800; color: #f2c94c; }
+      .search { display: grid; gap: 12px; }
+      input, select { width: 100%; box-sizing: border-box; padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.14); background: rgba(6,8,12,.72); color: #fff; }
+      .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+      .section { padding: 42px 0; }
+      h2 { font-size: clamp(28px, 4vw, 48px); margin: 0 0 14px; }
+      @media (max-width: 840px) { .hero, .grid { grid-template-columns: 1fr; } nav { align-items: flex-start; flex-direction: column; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a class="brand" href="#">SalonSphere Pro</a>
+        <div class="links">
+          <a class="pill" href="apps/web/app/page.tsx">Customer Login</a>
+          <a class="pill" href="apps/web/app/page.tsx">Customer Signup</a>
+          <a class="pill" href="apps/web/app/page.tsx">Business Login</a>
+          <a class="pill" href="apps/web/app/page.tsx">Business Signup</a>
+        </div>
+      </nav>
+      <section class="hero">
+        <div>
+          <h1>Luxury salon and spa commerce, built for serious scale.</h1>
+          <p>SalonSphere Pro connects customers with premium salons and spas while giving owners bookings, staff, payments, AI analytics, commissions, and branded storefronts in one cloud-native platform.</p>
+          <div class="links">
+            <a class="pill" href="apps/web/app/page.tsx">Open Next.js Experience</a>
+            <a class="pill" href="packages/db/prisma/schema.prisma">View Prisma Schema</a>
+            <a class="pill" href="apps/api/src/server.ts">View API</a>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="tabs"><button>Search</button><button>Book</button><button>Pay</button></div>
+          <div class="search">
+            <input value="Hair color, massage, facial" aria-label="Service" />
+            <select aria-label="Distance"><option>Within 5 miles</option><option>Open now</option></select>
+            <select aria-label="Payment"><option>Card - 5% discount</option><option>Cash - 10% deposit</option><option>Wallet</option></select>
+            <button>Find premium availability</button>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Enterprise modules included</h2>
+        <div class="grid">
+          <div class="card"><div class="metric">5</div><strong>Roles</strong><p>Customer, owner, spa owner, staff, super admin with RBAC.</p></div>
+          <div class="card"><div class="metric">9</div><strong>Booking steps</strong><p>Multi-service, multi-person, recurring bookings with conflict protection.</p></div>
+          <div class="card"><div class="metric">5%</div><strong>Commission</strong><p>Automated monthly commission, wallet minimums, and settlement reports.</p></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
