@@ -11,7 +11,8 @@
     "build": "npm run build --workspaces",
     "lint": "npm run lint --workspaces",
     "db:generate": "prisma generate --schema packages/db/prisma/schema.prisma",
-    "db:migrate": "prisma migrate dev --schema packages/db/prisma/schema.prisma"
+    "db:migrate": "prisma migrate dev --schema packages/db/prisma/schema.prisma",
+    "postinstall": "npm run db:generate"
   },
   "devDependencies": {
     "prisma": "^6.0.0",

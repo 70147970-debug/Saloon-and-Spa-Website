@@ -4,7 +4,7 @@
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
-    "build": "npm run lint",
+    "build": "prisma generate --schema prisma/schema.prisma",
     "generate": "prisma generate --schema prisma/schema.prisma",
     "migrate": "prisma migrate dev --schema prisma/schema.prisma",
     "lint": "prisma validate --schema prisma/schema.prisma"
