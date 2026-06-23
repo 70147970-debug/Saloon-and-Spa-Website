@@ -14,8 +14,10 @@
     "db:migrate": "prisma migrate dev --schema packages/db/prisma/schema.prisma",
     "postinstall": "npm run db:generate"
   },
+  "dependencies": {
+    "prisma": "^6.0.0"
+  },
   "devDependencies": {
-    "prisma": "^6.0.0",
     "typescript": "^5.7.0"
   },
   "overrides": {
