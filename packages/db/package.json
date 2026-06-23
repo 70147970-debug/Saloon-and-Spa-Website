@@ -4,10 +4,10 @@
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
-    "build": "prisma generate --schema prisma/schema.prisma",
-    "generate": "prisma generate --schema prisma/schema.prisma",
-    "migrate": "prisma migrate dev --schema prisma/schema.prisma",
-    "lint": "prisma validate --schema prisma/schema.prisma"
+    "build": "npx prisma generate --schema prisma/schema.prisma",
+    "generate": "npx prisma generate --schema prisma/schema.prisma",
+    "migrate": "npx prisma migrate dev --schema prisma/schema.prisma",
+    "lint": "npx prisma validate --schema prisma/schema.prisma"
   },
   "dependencies": {
     "@prisma/client": "^6.0.0"
