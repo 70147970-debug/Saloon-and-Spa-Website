@@ -2,7 +2,7 @@ import cors from "cors";
 import rateLimit from "express-rate-limit";
 import helmet from "helmet";
 
-export const secureHeaders = helmet({
+export const secureHeaders = (helmet as any)({
   crossOriginResourcePolicy: { policy: "cross-origin" }
 });
 
@@ -11,7 +11,7 @@ export const corsPolicy = cors({
   credentials: true
 });
 
-export const apiRateLimit = rateLimit({
+export const apiRateLimit = (rateLimit as any)({
   windowMs: 60_000,
   limit: 120,
   standardHeaders: true,
